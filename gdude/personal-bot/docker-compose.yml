@@ -1,0 +1,16 @@
+services:
+  gdude-personal-bot:
+    # This is a private repo, auth with a Forgejo token.
+    image: git.gareth-coles.dev/mercie.dev/personal-bot:latest
+    container_name: gdude-personal-bot
+
+    restart: unless-stopped
+
+    environment:
+      - KAGI_KEY
+      - TOKEN
+
+    volumes:
+      - /srv/docker/gdude/personal-bot/config:/bot/config
+      - /srv/docker/gdude/personal-bot/data:/bot/data
+      - /srv/docker/gdude/personal-bot/plugins:/bot/plugins
