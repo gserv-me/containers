@@ -8,6 +8,7 @@ services:
 
     environment:
       - KAGI_KEY
+      - KAGI_BETA_KEY
       - TOKEN
 
     volumes:
